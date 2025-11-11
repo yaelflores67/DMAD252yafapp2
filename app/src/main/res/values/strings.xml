@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">DMAD252yafapp2</string>
+    <string name="hnombre">Aquí nombre</string>
+    <string name="hedad">Aquí edad</string>
+    <string name="hcorreo">Aquí correo</string>
+    <string name="htelefono">Aquí teléfono</string>
+
+    <!-- Botones PrincipalActivity -->
+    <string name="p1btnnuevo">Nuevo</string>
+    <string name="p1btneditar">Editar</string>
+    <string name="p1btneliminar">Elimina</string>
+
+    <!-- Botones otras actividades -->
+    <string name="Graba1">Grabar</string>
+    <string name="Graba2">Actualizar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Títulos -->
+    <string name="titulo_agenda">Agenda</string>
+    <string name="titulo_datos">Datos</string>
+    <string name="titulo_registro_nuevo">Registro Nuevo</string>
+    <string name="titulo_actualizacion_datos">Actualización de Datos</string>
+
+    <!-- Labels de campos -->
+    <string name="label_nombre">Nombre</string>
+    <string name="label_edad">Edad</string>
+    <string name="label_correo">Correo</string>
+    <string name="label_telefono">Teléfono</string>
+</resources>
